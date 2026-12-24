@@ -81,6 +81,13 @@ export interface FeaturedWork {
 /** Open-source: upstream merged PRs first, then personal projects. */
 export const FEATURED_WORK: readonly FeaturedWork[] = [
   {
+    title: 'Angular nested selector scoping',
+    description:
+      'Merged compiler fix in angular/angular: stop nested `&` selectors such as `:host { &.md }` from getting a content attribute, so host-scoped rules match the host again.',
+    href: 'https://github.com/angular/angular/pull/72234',
+    stack: 'TypeScript / compiler / merged PR',
+  },
+  {
     title: 'Angular compiler-cli',
     description:
       'Merged bug fix in angular/angular: stop a TypeScript 5.9 crash during incremental rebuilds so diagnostics keep working after files change.',
@@ -114,6 +121,27 @@ export const FEATURED_WORK: readonly FeaturedWork[] = [
       'Merged feature in embabel/embabel-agent: expose MCP server readiness through Spring Boot Actuator with configurable tool thresholds.',
     href: 'https://github.com/embabel/embabel-agent/pull/1773',
     stack: 'Kotlin / Actuator / merged PR',
+  },
+  {
+    title: 'Embabel Dice MCP tools',
+    description:
+      'Merged feature in embabel/dice: expose context-scoped recall, list, store and get tools over MCP so external clients cannot read or write another context.',
+    href: 'https://github.com/embabel/dice/pull/52',
+    stack: 'Kotlin / MCP / merged PR',
+  },
+  {
+    title: 'Embabel Dice re-embed recovery',
+    description:
+      'Merged fix in embabel/dice: keep a re-embed moving past propositions the embedder rejects, with probe backoff instead of stopping the whole run.',
+    href: 'https://github.com/embabel/dice/pull/250',
+    stack: 'Kotlin / Embeddings / merged PR',
+  },
+  {
+    title: 'Embabel Dice Drivine 0.10',
+    description:
+      'Merged upgrade in embabel/dice: run storage on Drivine 0.10.0 so SQLite instants keep nanoseconds, scoped reads sort correctly, and layout-1 databases migrate on startup.',
+    href: 'https://github.com/embabel/dice/pull/252',
+    stack: 'Kotlin / Drivine / merged PR',
   },
   {
     title: 'Embabel Dice context-scoped history',
