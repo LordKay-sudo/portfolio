@@ -49,6 +49,13 @@ body {
   font-family: 'Mona Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
+/* Sticky nav is ~4.25rem; keep section titles fully below it on hash jumps. */
+#work,
+#projects,
+#skills {
+  scroll-margin-top: 5.5rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
